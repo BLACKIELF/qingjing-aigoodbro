@@ -6,6 +6,71 @@
 
 「一键清静」沿用超级清静模式，自动处理已适配的广告项，无需逐项选择。开始前备份，跳过未适配的机型脚本，保留服务通知和受保护组件。启动后在后台检查一次更新；需要时可在「更多 → 检查更新」手动检查。发现新版后由你决定是否下载和安装，不在后台自动下载。Windows 与安卓安装前核验文件摘要及应用身份；当前 Mac 包没有 Developer ID 签名，提供 DMG 手动安装入口。
 
+## v1.0.5 新增支持
+
+| 机型 | 型号 | 系统 | 适配与验证范围 |
+|---|---|---|---|
+| 一加 16 | `PYB110` | ColorOS 17 / Android 17 | 新增专用脚本。上游记录整轮执行及重复执行 |
+| 真我 GT5 Pro | `RMX3888` | ColorOS 15 / Android 15 | 新增专用脚本，路径来自报告者。脚本整轮待验证 |
+| REDMI K90 | `2510DRK44C` | HyperOS 4 / Android 17 | 新增型号匹配，与小米 18 Pro Max 共用脚本。社区记录九段中八段直接跑通，主题段另有条件 |
+| 华为 Pura X Max | `HOP-AL10` | HarmonyOS 7.0.0.111 | 新增 Mac / Windows 原生鸿蒙 USB 通道，要求 API 20 及以上。规则来源为上游在该机的实测 |
+| 一加 Ace 2 Pro | `PJA110` | ColorOS 14 / Android 14；ColorOS 16 / Android 16 | ColorOS 14 有部分记录。新增 ColorOS 16 脚本，覆盖搜索、商店和浏览器，待真机验证 |
+| OPPO Find N6 | `PLP120` | ColorOS 16；ColorOS 17 / Android 17 | ColorOS 16 有部分记录。ColorOS 17 补充小布建议和游戏中心入口，待复测 |
+
+验证记录来自上游维护者或社区。本分支未对这些新增适配做真机清理复测。
+
+## 全部适配机型
+
+v1.0.5 共收录 **46 个安卓型号**，均有本型号脚本或可直接匹配的共用脚本，另有上表中的 **1 个原生鸿蒙机型**有上游实测记录。下表与上面的新增支持表合起来是完整清单。可在手机「关于本机」中核对型号和系统。
+
+| 机型 | 型号 | 系统 | 适配与验证范围 |
+|---|---|---|---|
+| 荣耀 Magic V Flip2 | `CLE-AN00` | MagicOS 10 / Android 16 | 台账有部分验证记录 |
+| 荣耀 | `PNM-AN10` | MagicOS 10 | 台账有部分验证记录 |
+| 荣耀 | `WKL-AN20` | MagicOS 11 / Android 17 | 台账有部分验证记录 |
+| 魅族 21 Pro | `MEIZU 21 Pro` | Flyme 12.6 / Android 16 | 台账有部分验证记录 |
+| 一加 Ace 2 | `PHK110` | ColorOS 15 / Android 15；ColorOS 16 / Android 16 | 台账有部分验证记录 |
+| 一加 13T | `PKX110` | ColorOS 16 / Android 16 | 台账有部分验证记录 |
+| 一加 Ace 6T | `PLR110` | ColorOS 17 / Android 17 | 台账有部分验证记录 |
+| 一加 15T | `PLZ110` | ColorOS 17 | 台账有部分验证记录 |
+| OPPO Find N5 | `PKH110` | ColorOS 17 | 台账有部分验证记录 |
+| OPPO Find X8s | `PKT110` | ColorOS 17 / Android 17 | 台账有部分验证记录 |
+| OPPO Find X9 Pro | `PLG110` | ColorOS 16 / Android 16 | 台账有部分验证记录 |
+| OPPO Find X9 Ultra | `PMA110` | ColorOS 17 / Android 17 | 台账有部分验证记录 |
+| OPPO Find X10 Pro Max | `PMX110` | ColorOS 17 / Android 17 | 台账有部分验证记录 |
+| 真我 GT Neo5 SE | `RMX3700` | ColorOS 16 / Android 16 | 台账有部分验证记录 |
+| REDMI Note 12 Turbo | `23049RAD8C` | HyperOS 3 / Android 15 | 台账有部分验证记录 |
+| REDMI K70 | `23113RKC6C` | HyperOS 3 / Android 16 | 台账有部分验证记录 |
+| REDMI K70 Pro | `23117RK66C` | HyperOS 3 / Android 16 | 台账有部分验证记录 |
+| REDMI Note 14 5G | `24094RAD4C` | HyperOS 3 / Android 16 | 台账有部分验证记录 |
+| REDMI K80 Pro | `24122RKC7C` | HyperOS 3 / Android 16 | 台账有部分验证记录 |
+| REDMI K80 至尊版 | `25060RK16C` | HyperOS 2 / Android 16 | 台账有部分验证记录 |
+| REDMI Note 14 Pro | `24090RA29C` | HyperOS 3 | 台账有部分验证记录 |
+| REDMI K90 Pro Max | `25102RKBEC` | HyperOS 4 / Android 17 | 台账有部分验证记录 |
+| REDMI K90 至尊版 | `M332BF` | HyperOS 4 / Android 17 | 台账有部分验证记录 |
+| 三星 Galaxy Note10+ 5G（国行） | `SM-N9760` | One UI 4 | 台账有部分验证记录 |
+| iQOO Neo 系 | `V1986A` | Funtouch OS 13 / Android 12 | 台账有部分验证记录 |
+| vivo | `V2303A` | OriginOS 7 / Android 17 | 台账有部分验证记录 |
+| vivo | `V2309A` | OriginOS 6 / Android 16 | 台账有部分验证记录 |
+| iQOO | `V2324HA` | OriginOS / Android 16 | 台账有部分验证记录 |
+| vivo | `V2361A` | OriginOS / Android 16 | 台账有部分验证记录 |
+| vivo | `V2417A` | Android 16 | 台账有部分验证记录 |
+| vivo X Fold6 | `V2545A` | OriginOS 6 Fold / Android 16 | 台账无真机验证记录 |
+| vivo X300 Ultra | `V2547A` | OriginOS 7 / Android 17 | 台账有部分验证记录 |
+| vivo X300 Ultra 卫星通信版 | `V2547DA` | OriginOS 6 / Android 16；OriginOS 7 / Android 17 | 台账有部分验证记录 |
+| 小米 13 Ultra | `2304FPN6DC` | HyperOS 3 / Android 16 | 台账有部分验证记录 |
+| 小米 14 Pro | `23116PN5BC` | HyperOS 3 / Android 16 | 与小米 13 Ultra 共用脚本，有社区记录 |
+| 小米平板 7 | `2410CRP4CC` | HyperOS 2 / Android 15 | 台账有部分验证记录 |
+| 小米 15 | `24129PN74C` | HyperOS 3 / Android 16；HyperOS 4 / Android 17 | 台账有部分验证记录 |
+| 小米 MIX Flip 2 | `2505APX7BC` | HyperOS / Android 16（合盖外屏） | 台账有部分验证记录 |
+| 小米 17 Ultra（标准版） | `2512BPNDAC` | HyperOS 4 / Android 17 | 台账有部分验证记录 |
+| 小米 18 Pro Max | `M154FF` | HyperOS 4 / Android 17 | 台账有部分验证记录 |
+| 小米 18 Fold | `2608BPX34C` | HyperOS 4 / Android 17 | 与小米 18 Pro Max 共用脚本，有社区记录 |
+
+安卓验证范围以 [上游脚本台账](recipes/verified.toml) 和各机型记录为准。台账按脚本及系统版本记录覆盖情况。同型号的其他系统版本仍需检查实际匹配结果，共用脚本的验证记录按机型区分。
+
+未列出的安卓型号可根据检测结果使用通用功能，也可查阅[各品牌手动清单](docs/清单/README.md)。原生鸿蒙的连接条件见[鸿蒙适配说明](harmony/README.md)。
+
 ## Mac
 
 - Apple 芯片（M1 及以后），最低系统版本以包内检查结果为准；本版未公证。
@@ -28,19 +93,6 @@
 - 具体项目依赖机型、系统及机型脚本。第三方 App 自带的开屏广告不在范围内；无关闭开关的内容无法保证消失。
 - Mac / Windows 新增原生鸿蒙 HDC 通道，仅接受 API 20 及以上已授权 USB 设备；规则来自 Pura X Max（HOP-AL10）HarmonyOS 7.0.0.111 的上游记录，本项目未做鸿蒙真机复测。安卓 APK 仅用于安卓设备。
 - 没有实际手机结果时，不宣称整机去广告验证通过。
-
-## 本次新增适配
-
-同步上游最新源码 `1c9282c`，包含 0.4.2、0.4.3 修复及其后的机型更新。下表中的验证来自上游记录，本项目尚未在这些手机上复测。
-
-| 机型 | 系统 | 适配来源与范围 |
-|---|---|---|
-| 一加 16（PYB110） | ColorOS 17 / Android 17 | 新增专用脚本；上游记录整轮执行及重复执行验证 |
-| 真我 GT5 Pro（RMX3888） | ColorOS 15 / Android 15 | 按报告者路径新增专用脚本，整轮仍待复测 |
-| REDMI K90（2510DRK44C） | HyperOS 4 / Android 17 | 新增型号匹配，复用脚本；有社区分段记录，仍有条件限制 |
-| 一加 Ace 2 Pro（PJA110） | ColorOS 16 / Android 16 | 既有机型新增版本脚本，尚未整轮验证 |
-
-OPPO Find N6 原有脚本补充 ColorOS 17 的部分入口，属于已有机型完善。是否执行、处理哪些项目，以设备检测和脚本适配结果为准。
 
 ## 隐私与反馈
 
